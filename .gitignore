@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# env files - never commit real keys
+.env.local
+.env.*.local
+
+# build output
+dist/
+
+# editor
+.DS_Store
+.vscode/
